@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | PIRGL</title>
+<meta name="description" content="Helping data centers and AI compute run cooler, leaner and more efficiently. Independent cooling advisory from Rotterdam. Operating from January 2027.">
+<link rel="icon" href="assets/symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}body,#top,header,.marquee,#soon{-webkit-user-select:none;user-select:none}img{-webkit-user-drag:none;user-drag:none}footer{-webkit-user-select:text;user-select:text}body{margin:0;background:#0E1013}
+a{color:inherit}a:hover{color:#8FA9EE}
+.thermal{background:#0E1013 url(assets/thermal.jpg) 0% 50%/160% auto no-repeat;animation:drift 60s ease-in-out infinite alternate}
+.screen{min-height:min(100vh,920px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
+.mono{font-family:'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+@keyframes drift{to{background-position:100% 50%}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes blink{50%{opacity:.25}}
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.7s}
+@supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 25%}}
+.bar{transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both .9s}
+.marquee{display:flex;width:max-content;animation:slide 40s linear infinite}
+.live{animation:blink 1.6s ease-in-out infinite}
+.lift{transition:transform .3s,border-color .3s,background .3s}.lift:hover{transform:translateY(-4px);border-color:#446ACB}
+.tab{transition:background .2s,color .2s;cursor:pointer}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.14) translateX(-3%)}}
+@keyframes pulse{50%{opacity:.55;transform:scale(1.12)}}
+@keyframes roll{0%,18%{transform:translateY(0)}25%,43%{transform:translateY(-20%)}50%,68%{transform:translateY(-40%)}75%,93%{transform:translateY(-60%)}100%{transform:translateY(-80%)}}
+.zoom{animation:zoom 28s ease-in-out infinite alternate}.glow{animation:pulse 9s ease-in-out infinite}.rollin{animation:roll 10s cubic-bezier(.7,0,.3,1) infinite}
+.heat{color:#FFFFFF;animation:roll 10s cubic-bezier(.7,0,.3,1) infinite}
+.w{position:relative;display:block}.hot{position:absolute;left:0;top:0;filter:url(#pirgl-heat);opacity:0;animation:heatin 10s ease-out infinite both}
+.h1d{animation-delay:2.5s}.h2d{animation-delay:5s}.h3d{animation-delay:7.5s}
+@keyframes heatin{0%,6%{opacity:0}11%,19%{opacity:1}24%,100%{opacity:0}}
+.halos{position:absolute;left:0.25em;top:0;line-height:1.7em;font-weight:400;white-space:nowrap;pointer-events:none}.halo{position:absolute;left:0;top:0;color:transparent;text-shadow:0 0 24px rgba(244,160,96,0.75),0 0 60px rgba(217,120,72,0.5),0 0 110px rgba(217,110,70,0.3);opacity:0;animation:heatin 10s ease-out infinite both}
+.halo-long{text-shadow:0 0 22px rgba(244,160,96,0.45),0 0 50px rgba(217,120,72,0.26),0 0 90px rgba(217,110,70,0.12)}
+
+.cold{color:#FFFFFF;filter:url(#pirgl-cold)}
+.paused .heat,.paused .halo,.paused .hot,.paused .zoom,.paused .glow,.paused .rollin,.paused .marquee{animation-play-state:paused}
+.faq summary{list-style:none;cursor:pointer}.faq summary::-webkit-details-marker{display:none}.faq[open] .plus{transform:rotate(45deg)}.plus{transition:transform .25s}
+.bear{position:relative;display:block;flex:none;height:150px}.bear img{display:block;height:150px;width:auto}.bear .f{position:absolute;left:0;top:0;opacity:0}
+.f-blink{animation:fblink 7s steps(1,end) infinite}.f-dig{animation:fdig 7s steps(1,end) infinite}
+@keyframes fblink{0%{opacity:0}30%{opacity:1}32.5%{opacity:0}86%{opacity:1}88.5%{opacity:0}}
+@keyframes fdig{0%{opacity:0}62%{opacity:1}72%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>@media (max-width: 760px){h1{font-size:56px!important}#top p{width:auto!important;max-width:100%!important}}</style>
+</head>
+<body>
+<div style="font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #0E1013; background: #F2F4F2">
+
+
+<header style="position: sticky; top: 16px; z-index: 10; height: 0; overflow: visible">
+<nav style="max-width: 1360px; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 12px 12px 22px; background: rgba(30,33,38,0.55); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px">
+<a href="#top" aria-label="PIRGL home" style="display: flex"><img src="assets/logo-negative.png" alt="PIRGL" style="height: 24px; width: auto"></a>
+<a class="lift" href="#soon" style="text-decoration: none; color: #0E1013; background: #FFFFFF; padding: 10px 18px; border-radius: 4px; font-weight: 500; font-size: 15px; border: 1px solid #FFFFFF">Don’t click here</a>
+</div>
+</nav>
+</header>
+
+<svg aria-hidden="true" width="0" height="0" style="position: absolute; width: 0; height: 0"><defs><filter id="pirgl-heat" x="-20%" y="-40%" width="140%" height="180%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3"><animate attributeName="stdDeviation" values="2.6;3.6;2.6" dur="4s" repeatCount="indefinite"></animate></feGaussianBlur><feColorMatrix type="matrix" values="0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0"></feColorMatrix><feComponentTransfer><feFuncR type="table" tableValues="0.27 0.27 0.3 0.55 0.85 0.95 1 1 1 1 1"></feFuncR><feFuncG type="table" tableValues="0.42 0.42 0.45 0.45 0.55 0.7 0.84 0.93 0.97 1 1"></feFuncG><feFuncB type="table" tableValues="0.8 0.8 0.85 0.55 0.37 0.4 0.55 0.72 0.85 0.95 1"></feFuncB><feFuncA type="table" tableValues="0 0.55 0.95 1 1 1 1 1 1 1 1"></feFuncA></feComponentTransfer></filter><filter id="pirgl-cold" x="-20%" y="-40%" width="140%" height="180%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.5"></feGaussianBlur><feColorMatrix type="matrix" values="0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0"></feColorMatrix><feComponentTransfer><feFuncR type="table" tableValues="0.16 0.16 0.2 0.27 0.4 0.56 0.72 0.85 0.93 0.98 1"></feFuncR><feFuncG type="table" tableValues="0.25 0.25 0.32 0.42 0.55 0.66 0.78 0.88 0.95 0.99 1"></feFuncG><feFuncB type="table" tableValues="0.55 0.55 0.65 0.8 0.88 0.93 0.96 0.98 1 1 1"></feFuncB><feFuncA type="table" tableValues="0 0.5 0.95 1 1 1 1 1 1 1 1"></feFuncA></feComponentTransfer></filter></defs></svg>
+<section id="top" class="screen" style="position: relative; overflow: hidden; color: #FFFFFF; background: #0E1013; min-height: 100svh">
+<canvas class="contour" data-seed="1" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,16,19,0.55), rgba(14,16,19,0.15) 40%, rgba(14,16,19,0.85))"></div>
+<div style="position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 140px 24px 160px; gap: 28px">
+<h1 class="rise d1" style="margin: 0; font-size: 104px; line-height: 1.02; font-weight: 300; letter-spacing: -0.03em">Cooling decisions<br>for every <span class="rollwrap" style="position: relative; display: inline-block; vertical-align: -0.489em; margin: -0.35em -0.25em"><span class="roll" style="position: relative; display: block; height: 1.7em; line-height: 1.7em; overflow: hidden; -webkit-mask-image: linear-gradient(180deg, transparent, #000 22%, #000 78%, transparent); mask-image: linear-gradient(180deg, transparent, #000 22%, #000 78%, transparent); padding-left: 0.25em; padding-right: 0.25em; text-align: left"><span class="rollin heat" style="display: flex; flex-direction: column; font-weight: 400"><span class="w"><span>megawatt.</span><span class="hot " aria-hidden="true">megawatt.</span></span><span class="w"><span>rack.</span><span class="hot h1d" aria-hidden="true">rack.</span></span><span class="w"><span>litre.</span><span class="hot h2d" aria-hidden="true">litre.</span></span><span class="w"><span>euro.</span><span class="hot h3d" aria-hidden="true">euro.</span></span><span class="w"><span>megawatt.</span></span></span></span></span></h1>
+<p class="rise d2" style="margin: 0; max-width: 640px; width: 433px; font-size: 22px; line-height: 1.45; font-weight: 300; color: #D4D9DF">Helping data centers and AI compute run cooler, leaner and more efficiently.</p>
+</div>
+<a href="#soon" aria-label="Scroll down" class="rise d3" style="position: absolute; left: 50%; bottom: 84px; margin-left: -22px; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"></path></svg></a>
+
+<div style="position: absolute; left: 0; right: 0; bottom: 0; border-top: 1px solid #23272E; overflow: hidden; padding: 18px 0; background: rgba(14,16,19,0.7)">
+<div class="marquee mono" style="gap: 56px; color: #9AA3AE; font-size: 12px; padding-left: 56px">
+<span>Direct-to-chip</span><span>Immersion</span><span>Rear-door HX</span><span>Free cooling</span><span>Adiabatic</span><span>Heat reuse</span><span>Thermal materials</span><span>Graphene</span>
+<span>Direct-to-chip</span><span>Immersion</span><span>Rear-door HX</span><span>Free cooling</span><span>Adiabatic</span><span>Heat reuse</span><span>Thermal materials</span><span>Graphene</span>
+</div>
+</div>
+</section>
+
+<section id="soon" class="screen" style="background: #C8D1CB; min-height: 100svh">
+<div style="max-width: 1240px; width: 100%; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px">
+<span class="bear" role="img" aria-label="Teddy bear in a white hard hat digging with a shovel"><img src="assets/bear-open.webp" alt=""><img class="f f-blink" src="assets/bear-blink.webp" alt=""><img class="f f-dig" src="assets/bear-dig.webp" alt=""></span>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 class="reveal" style="margin: 0; font-size: 24px; font-weight: 600; color: #0E1013; white-space: nowrap">Coming soon.</h2>
+<p class="mono" style="margin: 0; font-size: 11px; color: #44514A; white-space: nowrap">Operating from January 2027</p>
+</div>
+</div>
+</section>
+
+<footer style="background: #0E1013; color: #9AA3AE; border-top: 1px solid #23272E">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<img src="assets/logo-negative.png" alt="PIRGL" style="height: 26px; width: auto; align-self: flex-start">
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C3CAD2">Cool Down.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><span class="mono" style="font-size: 11px; color: #5A6270">Contact</span><a href="mailto:info@pirgl.com" style="text-decoration: none">info@pirgl.com</a><a href="https://www.linkedin.com/company/pirgl" style="text-decoration: none">LinkedIn</a></div>
+</div>
+</footer>
+
+</div>
+<script>
+/* PIRGL – live thermal field */
+(() => {
+  class ThermalField {
+    constructor() { this.state = { paused: false }; }
+
+  init() {
+    this._cv = []; this._t = 0;
+    this._boot = setTimeout(() => {
+      document.querySelectorAll('canvas.contour').forEach((c, i) => this._cv.push(this._mk(c, i)));
+      this._loop();
+    }, 60);
+  }
+  destroy() {
+    clearTimeout(this._boot); cancelAnimationFrame(this._raf);
+    (this._cv || []).forEach(o => { o.ro && o.ro.disconnect(); o.io && o.io.disconnect(); });
+  }
+  _mk(c, i) {
+    const o = { c, ctx: c.getContext('2d'), seed: +(c.dataset.seed || i + 1), vis: true, mx: 0.5, my: 0.5, mt: 0, mh: 0, f: null };
+    const fit = () => {
+      const r = c.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 1.5);
+      o.w = r.width; o.h = r.height; o.d = d; o.drawn = false;
+      c.width = Math.max(1, Math.round(r.width * d)); c.height = Math.max(1, Math.round(r.height * d));
+    };
+    fit();
+    if (window.ResizeObserver) { o.ro = new ResizeObserver(fit); o.ro.observe(c); }
+    if (window.IntersectionObserver) { o.io = new IntersectionObserver(e => { o.vis = e[0].isIntersecting; }); o.io.observe(c); }
+    const host = c.parentElement;
+    host.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); o.mx = (e.clientX - r.left) / r.width; o.my = (e.clientY - r.top) / r.height; o.mt = 1; });
+    host.addEventListener('pointerleave', () => { o.mt = 0; });
+    return o;
+  }
+  _loop() {
+    const mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    let last = 0;
+    const step = ts => {
+      this._raf = requestAnimationFrame(step);
+      if (ts - last < 33) return;
+      last = ts;
+      const still = this.state.paused || (mq && mq.matches);
+      if (!still) this._t += 0.033;
+      this._cv.forEach(o => {
+        const settling = Math.abs(o.mt - o.mh) > 0.01;
+        if (o.vis && (!still || !o.drawn || settling || o.mt)) this._draw(o);
+      });
+    };
+    this._raf = requestAnimationFrame(step);
+  }
+  _col(p) {
+    const S = [[0, 43, 78, 158], [0.28, 68, 106, 203], [0.48, 143, 169, 238], [0.62, 200, 209, 203], [0.8, 217, 139, 95], [1, 244, 186, 128]];
+    for (let k = 1; k < S.length; k++) if (p <= S[k][0]) {
+      const a = S[k - 1], b = S[k], q = (p - a[0]) / (b[0] - a[0]);
+      return [0, 1, 2].map(j => Math.round(a[j + 1] + (b[j + 1] - a[j + 1]) * q)).join(',');
+    }
+    return '244,186,128';
+  }
+  _draw(o) {
+    const { ctx, w, h, d } = o;
+    if (!w || !h) return;
+    o.drawn = true; o.mh += (o.mt - o.mh) * 0.08;
+    const t = this._t, s = o.seed, cell = 11, A = w / h;
+    const nx = Math.ceil(w / cell) + 1, ny = Math.ceil(h / cell) + 1;
+    if (!o.f || o.f.length !== nx * ny) o.f = new Float32Array(nx * ny);
+    const f = o.f, src = [];
+    for (let k = 0; k < 5; k++) src.push([
+      (0.5 + 0.42 * Math.sin(t * (0.05 + 0.013 * k) + s * 1.7 + k * 2.1)) * A,
+      0.5 + 0.4 * Math.cos(t * (0.043 + 0.011 * k) + s * 0.9 + k * 1.3),
+      (k % 2 ? -0.75 : 1) * (0.85 + 0.25 * Math.sin(t * 0.11 + k + s)),
+      1 / Math.pow(0.2 + 0.05 * k, 2)
+    ]);
+    const mx = o.mx * A, my = o.my, mh = o.mh * 1.2;
+    for (let j = 0; j < ny; j++) {
+      const v = j * cell / h;
+      for (let i = 0; i < nx; i++) {
+        const u = i * cell / h;
+        let val = 0.28 * Math.sin(u * 2.3 + t * 0.07 + s) * Math.cos(v * 2.9 - t * 0.05);
+        for (let k = 0; k < 5; k++) { const p = src[k], dx = u - p[0], dy = v - p[1]; val += p[2] * Math.exp(-(dx * dx + dy * dy) * p[3]); }
+        if (mh > 0.005) { const dx = u - mx, dy = v - my; val += mh * Math.exp(-(dx * dx + dy * dy) * 22); }
+        f[j * nx + i] = val;
+      }
+    }
+    ctx.setTransform(d, 0, 0, d, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+    const NE = nx * ny * 2;
+    if (!o.nb || o.nb.length !== NE * 2) { o.nb = new Int32Array(NE * 2).fill(-1); o.px = new Float32Array(NE * 2); o.seen = new Uint8Array(NE); }
+    const nb = o.nb, px = o.px, seen = o.seen;
+    const N = 24, lo = -1.1, hi = 1.7, touched = [];
+    const link = (p, q) => {
+      if (nb[p * 2] < 0) { nb[p * 2] = q; touched.push(p); } else nb[p * 2 + 1] = q;
+      if (nb[q * 2] < 0) { nb[q * 2] = p; touched.push(q); } else nb[q * 2 + 1] = p;
+    };
+    for (let n = 1; n < N; n++) {
+      const Lv = lo + (hi - lo) * n / N, major = n % 4 === 0, col = this._col(n / N);
+      touched.length = 0;
+      for (let j = 0; j < ny - 1; j++) {
+        for (let i = 0; i < nx - 1; i++) {
+          const k = j * nx + i, a = f[k], b = f[k + 1], c = f[k + nx + 1], dd = f[k + nx];
+          const id = (a > Lv ? 8 : 0) | (b > Lv ? 4 : 0) | (c > Lv ? 2 : 0) | (dd > Lv ? 1 : 0);
+          if (id === 0 || id === 15) continue;
+          const x0 = i * cell, y0 = j * cell;
+          const E = [k * 2, (k + 1) * 2 + 1, (k + nx) * 2, k * 2 + 1];
+          const pt = e => {
+            const g = E[e];
+            if (e === 0) { px[g * 2] = x0 + cell * (Lv - a) / (b - a); px[g * 2 + 1] = y0; }
+            else if (e === 1) { px[g * 2] = x0 + cell; px[g * 2 + 1] = y0 + cell * (Lv - b) / (c - b); }
+            else if (e === 2) { px[g * 2] = x0 + cell * (Lv - dd) / (c - dd); px[g * 2 + 1] = y0 + cell; }
+            else { px[g * 2] = x0; px[g * 2 + 1] = y0 + cell * (Lv - a) / (dd - a); }
+            return g;
+          };
+          const seg = (p, q) => link(pt(p), pt(q));
+          switch (id) {
+            case 1: case 14: seg(2, 3); break;
+            case 2: case 13: seg(1, 2); break;
+            case 3: case 12: seg(1, 3); break;
+            case 4: case 11: seg(0, 1); break;
+            case 5: seg(0, 3); seg(1, 2); break;
+            case 6: case 9: seg(0, 2); break;
+            case 7: case 8: seg(0, 3); break;
+            case 10: seg(0, 1); seg(2, 3); break;
+          }
+        }
+      }
+      ctx.beginPath();
+      for (let t0 = 0; t0 < touched.length; t0++) {
+        let start = touched[t0];
+        if (seen[start]) continue;
+        let prev = -1, cur = start, closed = false;
+        for (let g = 0; g < 100000; g++) {
+          const n1 = nb[cur * 2], n2 = nb[cur * 2 + 1];
+          if (n2 < 0) break;
+          const nx2 = n1 === prev ? n2 : n1;
+          prev = cur; cur = nx2;
+          if (cur === start) { closed = true; break; }
+        }
+        const pts = [];
+        start = cur; prev = -1;
+        for (let g = 0; g < 100000; g++) {
+          seen[cur] = 1; pts.push(px[cur * 2], px[cur * 2 + 1]);
+          const n1 = nb[cur * 2], n2 = nb[cur * 2 + 1];
+          let nxt = n1 === prev ? n2 : n1;
+          if (n1 === prev && n2 < 0) nxt = -1;
+          if (nxt < 0 || nxt === start) break;
+          prev = cur; cur = nxt;
+        }
+        const m = pts.length / 2;
+        if (m < 2) continue;
+        if (closed && m > 2) {
+          ctx.moveTo((pts[0] + pts[2]) / 2, (pts[1] + pts[3]) / 2);
+          for (let q = 1; q <= m; q++) {
+            const i1 = (q % m) * 2, i2 = ((q + 1) % m) * 2;
+            ctx.quadraticCurveTo(pts[i1], pts[i1 + 1], (pts[i1] + pts[i2]) / 2, (pts[i1 + 1] + pts[i2 + 1]) / 2);
+          }
+        } else {
+          ctx.moveTo(pts[0], pts[1]);
+          for (let q = 1; q < m - 1; q++) ctx.quadraticCurveTo(pts[q * 2], pts[q * 2 + 1], (pts[q * 2] + pts[q * 2 + 2]) / 2, (pts[q * 2 + 1] + pts[q * 2 + 3]) / 2);
+          ctx.lineTo(pts[m * 2 - 2], pts[m * 2 - 1]);
+        }
+      }
+      for (let t0 = 0; t0 < touched.length; t0++) { const p = touched[t0]; nb[p * 2] = -1; nb[p * 2 + 1] = -1; seen[p] = 0; }
+      if (major) { ctx.shadowColor = 'rgba(' + col + ',0.9)'; ctx.shadowBlur = 10; ctx.lineWidth = 1.4; ctx.strokeStyle = 'rgba(' + col + ',0.9)'; }
+      else { ctx.shadowBlur = 0; ctx.lineWidth = 0.8; ctx.strokeStyle = 'rgba(' + col + ',0.38)'; }
+      ctx.stroke();
+    }
+    ctx.shadowBlur = 0;
+  }
+  }
+  new ThermalField().init();
+})();
+</script>
+</body>
+</html>
